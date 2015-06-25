@@ -4,6 +4,6 @@ The goal of this wiki is to explain in details how to setup/configure/run Col*Fu
 
 This particular repository is used for the front end development (from legacy pligg based website).
 
-Prerequisites/Dependencies go [here](prereq)
+Prerequisites/Dependencies go [here](Dependencies)
 
 Useful links go [[here]]
