@@ -10,3 +10,5 @@
 8. Log into Neo4j admin page and to indexes tab (the url should be something like this: http://localhost:7474/webadmin/#/index/). Add node index with name "sources" and relationship index with name "rels".
 
 By now, you should be able to open Colfusion page on local machine. Open your browser and go to http://localhost/Colfusion/
+
+Continue [here]() to set up the back end.
