@@ -11,4 +11,4 @@
 
 By now, you should be able to open Colfusion page on local machine. Open your browser and go to http://localhost/Colfusion/
 
-Continue [here]() to set up the back end.
+Continue [here](https://github.com/ColFusion/ColfusionServer/wiki/Development-Environment-Setup) to set up the back end.
