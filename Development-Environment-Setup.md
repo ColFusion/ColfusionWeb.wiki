@@ -8,3 +8,5 @@
 6. If you are on Unix based system, you might need to give write permissions to cache/templates_c and OriginalSmarty/templates_c folder, upload_raw_data, temp, sourceDesAttachments folders.
 7. You might need to change there the log file should be created by updating [this line](https://github.com/ColFusion/ColfusionWeb/blob/develop/conf/log4php.xml#L7) on your local machine.
 8. Log into Neo4j admin page and to indexes tab (the url should be something like this: http://localhost:7474/webadmin/#/index/). Add node index with name "sources" and relationship index with name "rels".
+
+By now, you should be able to open Colfusion page on local machine. Open your browser and go to http://localhost/Colfusion/
