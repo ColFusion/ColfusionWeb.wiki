@@ -9,7 +9,7 @@ This particular repository is used for the front end development (from legacy pl
 
 For the repository management we use git flow described in this blog post "A successful Git branching model" - http://nvie.com/posts/a-successful-git-branching-model/
 
-To install local development environment, follow [this link](https://github.com/ColFusion/ColFusion/wiki/dev_env_setup).
+To install local development environment, follow [this link](https://github.com/ColFusion/ColFusion/wiki/Development-Environment-Setup).
 
 ***
 
