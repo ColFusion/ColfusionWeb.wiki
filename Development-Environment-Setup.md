@@ -1,3 +1,5 @@
+# THIS IS OUTDATED INFO, go [HERE](https://github.com/ColFusion/ColFusion/wiki/dev_env_setup).
+
 ## A set of steps to setup local development environment
 
 1. Depending on your OS, install either LAMP, MAMP, or WAMP.
