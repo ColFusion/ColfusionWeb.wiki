@@ -1,4 +1,4 @@
-# THIS IS OUTDATED INFO, go [HERE](https://github.com/ColFusion/ColFusion/wiki/dev_env_setup).
+# THIS IS OUTDATED INFO, go [HERE](https://github.com/ColFusion/ColFusion/wiki/Development-Environment-Setup).
 
 ## A set of steps to setup local development environment
 
